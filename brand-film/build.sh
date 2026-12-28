@@ -8,6 +8,6 @@ bake 2.3667 cut1; bake 9.5667 cut2; bake 14.9667 cut3; bake 22.7667 cut4
 case "${1:-draft}" in
  plates) ;;
  draft) ./render_parallel.sh draft.mp4 audio/mix.wav --scale 0.5;;
- final) python3 score.py; python3 "$SKILL/scripts/mix.py" --duration 27.6 --music audio/score.wav --music-gain 0 --out audio/mix.wav
+ final) python3 score.py; python3 "$SKILL/scripts/mix.py" --duration 27.6 --music audio/score.wav --music-gain 0 --tp -2.5 --out audio/mix.wav
         ./render_parallel.sh glamified-blank-line.mp4 audio/mix.wav --shutter 180 --subframes 8;;
 esac

@@ -2,4 +2,5 @@ audio/*.wav
 .plates.html
 draft.mp4*
 *.events.json
+# full-quality master: rebuild with ./build.sh final
 glamified-blank-line.mp4
