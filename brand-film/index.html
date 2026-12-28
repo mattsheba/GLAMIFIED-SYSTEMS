@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Glamified Designs Zambia: The blank line</title>
+<link rel="stylesheet" href="./runtime/fonts.css">
+<style>
+@font-face{font-family:ArchivoI;src:url(assets/archivo-latin-standard-italic.woff2);font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:Archivo;src:url(assets/archivo-latin-wght-normal.woff2);font-weight:100 900}
+@font-face{font-family:Young;src:url(assets/young-serif-latin-400-normal.woff2)}
+@font-face{font-family:Hand;src:url(assets/caveat-brush-latin-400-normal.woff2)}
+:root{--ink:#0d1b17;--copper:#a85a24;--sun:#f0a81c}
+*{box-sizing:border-box}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#000}
+#main{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;background:#d9ceb4;color:var(--ink);font-family:Archivo;font-weight:500}
+.scene,.cam{position:absolute;left:0;top:0;width:1920px;height:1080px}
+.scene{overflow:hidden}
+.plate{position:absolute;left:0;top:0;width:1920px;height:1080px;background-size:100% 100%}
+.hand{position:absolute;font-family:Hand;white-space:pre;color:#241b14;line-height:1}
+/* the slot: two groups, each a half of (paper + sentence + picture) */
+.g{position:absolute;left:-60px;width:2040px;height:540px;overflow:hidden}
+.g.t{top:0}.g.b{top:540px}
+.in{position:absolute;left:60px;width:1920px;height:1080px}
+.t .in{top:0}.b .in{top:-540px}
+.in .pp{position:absolute;left:-60px;top:0;width:2040px;height:1080px;background:url(assets/paper.jpg) center/100% 100%}
+.half{position:absolute;left:0;width:1920px;height:540px;background-size:1920px 1080px;filter:drop-shadow(0 0 26px rgba(30,16,4,.6))}
+.t .half{top:0;background-position:0 0}.b .half{top:540px;background-position:0 -540px}
+.say{position:absolute;left:0;top:458px;width:1920px;text-align:center;font-family:ArchivoI;font-style:normal;font-weight:800;font-size:124px;line-height:164px;letter-spacing:-.012em;white-space:pre;color:var(--ink)}
+.blade{position:absolute;left:0;top:537px;height:6px;width:1920px;background:linear-gradient(90deg,rgba(255,214,160,0),#ffe2b8 70%,#fff);transform-origin:0 50%;box-shadow:0 0 22px rgba(255,190,110,.8)}
+/* form */
+#sheet{position:absolute;left:350px;top:56px;width:1220px;height:1300px;background:url(assets/paper.jpg) center/2300px 1300px;box-shadow:0 2px 3px rgba(0,0,0,.35),26px 34px 70px rgba(10,4,0,.6);transform:rotate(-1.1deg)}
+#sheet .p{position:absolute;white-space:pre;line-height:1}
+.rule{position:absolute;left:90px;width:1040px;height:3px;background:#5d5342;opacity:.75}
+.row{font-size:46px;font-weight:500;left:90px}
+#stamp{position:absolute;left:640px;top:742px;width:500px;height:166px;border:9px solid var(--copper);border-radius:18px;color:var(--copper);font-family:ArchivoI;font-weight:800;font-size:84px;line-height:146px;text-align:center;mix-blend-mode:multiply;letter-spacing:-.01em}
+/* label */
+#lab{position:absolute;left:684px;top:329px;width:511px;height:504px;overflow:hidden;mix-blend-mode:multiply}
+#lab svg{position:absolute;left:0;top:0;width:511px;height:516px}
+.sl{position:absolute;background:url(assets/paper.jpg) center/900px 600px;overflow:hidden}
+.sl u{position:absolute;inset:0;mix-blend-mode:multiply;text-decoration:none}.sl svg{position:absolute;left:0;top:0;width:100%;height:100%}
+.sl i{position:absolute;inset:0;display:block}
+/* phone site: 393pt wide, scale .915 */
+#scr{position:absolute;left:803px;top:160px;width:361px;height:776px;border-radius:32px;overflow:hidden;mix-blend-mode:multiply}
+#site{position:absolute;left:0;top:0;width:393px;height:846px;transform-origin:0 0;transform:scale(.919);background:#fdf8ec;font-family:Archivo;color:#14342a}
+#site .a{position:absolute;white-space:pre;line-height:1}
+/* stock system */
+#sys{position:absolute;left:760px;top:-14px;width:1260px;height:352px;background:#fbf6ea;border-radius:0 0 0 22px;box-shadow:0 30px 70px rgba(0,0,0,.45);overflow:hidden}
+#sys .r{position:absolute;left:0;width:1160px;height:124px;border-bottom:2px solid #ddd2ba;font-size:46px;line-height:124px;padding-left:46px;white-space:pre}
+#sys .r b{position:absolute;right:52px;top:0;font-weight:650}
+</style></head><body>
+<div id="main">
+ <section id="A" class="scene"><div id="camA" class="cam"><div class="plate" style="background-image:url(assets/jar_tape.jpg)"></div>
+  <div class="hand" id="tape" style="left:722px;top:600px;font-size:88px;transform:rotate(.6deg);mix-blend-mode:multiply">Chipo's honey</div></div></section>
+
+ <section id="B" class="scene"><div id="camB" class="cam"><div class="plate" style="background-image:url(assets/desk.jpg)"></div>
+  <div id="sheet" data-ui="paper form (prop)">
+   <div class="p" style="left:88px;top:78px;font-size:70px;font-weight:700;letter-spacing:-.02em">Business registration</div>
+   <div class="p" style="left:90px;top:206px;font-size:38px;color:#54503f">Proposed company name</div>
+   <div class="hand" id="nm" style="left:98px;top:262px;font-size:118px">Chipo's Honey Ltd</div>
+   <div class="rule" style="top:376px"></div>
+   <div class="p row" style="top:446px">Name search</div><div class="rule" style="top:516px"></div>
+   <div class="p row" style="top:560px">Certificate of incorporation</div><div class="rule" style="top:630px"></div>
+   <div class="p row" style="top:674px">ZRA TPIN</div><div class="rule" style="top:744px"></div>
+   <div class="hand" id="h1" style="left:850px;top:432px;font-size:76px">cleared</div>
+   <div class="hand" id="h2" style="left:850px;top:546px;font-size:76px">issued</div>
+   <div class="hand" id="h3" style="left:850px;top:660px;font-size:76px">active</div>
+   <div id="stw" style="position:absolute;inset:0"><div id="stamp">Registered</div></div>
+  </div></div></section>
+
+ <section id="C" class="scene"><div id="camC" class="cam"><div class="plate" style="background-image:url(assets/jar_label.jpg)"></div>
+  <div id="lab"></div>
+  <div id="sweep" style="position:absolute;left:684px;top:329px;width:511px;height:516px;overflow:hidden;mix-blend-mode:soft-light"><div id="sw" style="position:absolute;left:-300px;top:-100px;width:260px;height:760px;transform:rotate(14deg);background:linear-gradient(90deg,rgba(255,240,200,0),rgba(255,244,214,1),rgba(255,240,200,0))"></div></div>
+ </div></section>
+
+ <section id="D" class="scene"><div id="camD" class="cam"><div class="plate" style="background-image:url(assets/phone.jpg)"></div>
+  <div class="sl" id="blurlab" style="left:470px;top:470px;width:312px;height:300px;filter:blur(5px) brightness(.93)"></div>
+  <div id="scr"><div id="site" data-ui="site">
+    <div class="a" style="left:30px;top:17px;font-size:16px;font-weight:650">07:52</div>
+    <svg class="a" style="left:330px;top:18px" width="28" height="14"><rect x="1" y="1" width="22" height="11" rx="3" fill="none" stroke="#14342a" stroke-width="1.5"/><rect x="3" y="3" width="15" height="7" rx="1.5" fill="#14342a"/><rect x="24.5" y="4.5" width="2" height="4" fill="#14342a"/></svg>
+    <div id="page" style="position:absolute;left:0;top:44px;width:393px;height:900px">
+     <div style="position:absolute;left:0;top:58px;width:393px;height:392px;overflow:hidden"><div id="pic" style="position:absolute;left:0;top:0;width:393px;height:392px;background:url(assets/cut3.jpg) 49% 52%/920px 518px"></div></div>
+     <div style="position:absolute;left:0;top:0;width:393px;height:58px;background:#fdf8ec"><div class="a" style="left:20px;top:14px;font:27px/30px Young">Chipo's</div>
+      <svg class="a" style="left:346px;top:16px" width="26" height="26" fill="none" stroke="#14342a" stroke-width="2"><path d="M3 9h20l-2 14H5z"/><path d="M8 9c0-8 10-8 10 0"/></svg></div>
+     <div class="a" style="left:20px;top:474px;font:31px/34px Young">Miombo honey</div>
+     <div class="a" style="right:20px;top:478px;font-size:27px;font-weight:700">K 120</div>
+     <div class="a" style="left:20px;top:520px;font-size:18px;line-height:25px;color:#4a5a4c">A 500 g jar from the hives in Mkushi.
+Pay with mobile money.</div>
+     <div id="btn" style="position:absolute;left:20px;top:592px;width:353px;height:62px;border-radius:12px;background:#14342a;color:#fdf8ec;font-size:23px;font-weight:650;line-height:62px;text-align:center"><span id="b1" style="position:absolute;inset:0">Order one jar</span><span id="b2" style="position:absolute;inset:0;color:#14342a">Ordered. On its way.</span></div>
+    </div></div></div>
+  <div id="tap" style="position:absolute;left:946px;top:718px;width:76px;height:76px;border-radius:50%;background:rgba(20,30,24,.28);border:2px solid rgba(255,255,255,.55)"></div>
+ </div></section>
+
+ <section id="E" class="scene"><div id="camE" class="cam"><div class="plate" style="background-image:url(assets/shelf.jpg)"></div><div id="labs"></div>
+   <div id="j5" style="position:absolute;left:1443px;top:415px;width:338px;height:406px"><img src="assets/jar5.png" style="position:absolute;left:0;top:0;width:338px;height:406px"></div></div>
+  <div id="sysw" class="cam"><div id="sys" data-ui="stock"><div id="rows" style="position:absolute;left:0;top:0;width:1260px;height:500px">
+    <div class="r" id="r1" style="top:14px;height:210px;line-height:210px;font-family:Young;font-size:58px">Miombo honey<b style="font:750 150px/206px Archivo;letter-spacing:-.04em;right:262px"><span id="n5" style="position:absolute;right:0;top:0">5</span><span id="n4" style="position:absolute;right:0;top:0;color:var(--copper)">4</span></b><b style="font:500 46px/216px Archivo">jars left</b></div>
+    <div class="r" id="r2" style="top:224px;border:0">Mutale ordered one jar<b>K 120 paid</b></div></div></div></div></section>
+
+ <section id="F" class="scene"><div class="plate" id="fp" style="background-image:url(assets/paper.jpg)"></div>
+  <div id="q" class="say" style="top:458px">What's yours called?</div>
+  <canvas id="gl" style="position:absolute;left:0;top:0;width:1920px;height:1080px;filter:drop-shadow(20px 26px 22px rgba(50,28,8,.42))"></canvas>
+  <svg id="lock" style="position:absolute;left:457.5px;top:176px;width:1005px;height:623px;overflow:visible" viewBox="0 0 2010 1246">
+   <defs><linearGradient id="cu" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="2000" y2="0"><stop offset="0" stop-color="#7f4016"/><stop offset=".5" stop-color="#a45822"/><stop offset="1" stop-color="#ce7f44"/></linearGradient></defs>
+   <g id="flat"></g><g id="lname"></g><g id="lsub"></g></svg>
+  <div id="url" style="position:absolute;left:0;top:872px;width:1920px;text-align:center;font-size:52px;line-height:64px;font-weight:550;white-space:pre">glamifiedsystems.com</div>
+ </section>
+ <div id="slots"></div>
+</div>
+<script src="./runtime/vendor/gsap.min.js"></script><script src="./runtime/motion.js"></script><script src="./assets/logo-paths.js"></script>
+<script>
+const M=Motion.film({fps:30,duration:27.6,width:1920,height:1080,clock:'smooth'});
+const $=s=>document.querySelector(s), TAN=Math.tan(10*Math.PI/180);   // the logo's own slant
+
+/* ---------- label art (illustrative client brand) ---------- */
+const half=(r,f)=>`<path d="M${256-r} 372a${r} ${r} 0 0 1 ${2*r} 0z" fill="${f}"/>`;
+const tri=Array.from({length:13},(_,i)=>`<path d="M${-4+i*40} 372l20 30 20-30z" fill="#f0a81c"/>`).join('');
+const L=[
+ `<g class="k1">${half(196,'#f3b02a')}</g>`,
+ `<g class="k2"><rect y="372" width="512" height="144" fill="#163b2f"/></g>`,
+ `<g class="k3"><path fill-rule="evenodd" fill="#b4431c" d="M96 372a160 160 0 0 1 320 0h-22a138 138 0 0 0 -276 0z M140 372a116 116 0 0 1 232 0h-30a86 86 0 0 0 -172 0z"/>${half(58,'#b4431c')}</g>`,
+ `<g class="k4"><text x="256" y="138" text-anchor="middle" font-family="Young" font-size="126" letter-spacing="-3" fill="#163b2f">Chipo's</text></g>`];
+const top5=`<g class="k5">${tri}<text x="256" y="468" text-anchor="middle" font-family="Young" font-size="50" fill="#fdf5e2">Miombo honey</text></g>`;
+const svg=a=>`<svg viewBox="0 0 511 516">${a}</svg>`;
+$('#lab').innerHTML=L.map(svg).join('')+svg(top5);
+const labelHTML=L.map(svg).join('')+svg(top5);
+$('#blurlab').innerHTML='<u>'+labelHTML+'</u>';
+const mk=(x,y,w,sh)=>`<div class="sl" data-ui="jar label (prop)" style="left:${x}px;top:${y}px;width:${w}px;height:${w*.98}px"><u>${labelHTML}</u><i style="background:linear-gradient(90deg,rgba(40,20,0,.18),rgba(255,255,255,.10) 28%,rgba(20,10,0,${sh}))"></i></div>`;
+$('#labs').innerHTML=mk(207,556,234,.25)+mk(520,556,242,.32)+mk(850,558,238,.4)+mk(1173,560,240,.45);
+$('#j5').insertAdjacentHTML('beforeend',mk(60,146,232,.62));
+
+/* ---------- the slot: cut, part, say, slice the sentence, open ---------- */
+function slot(n,cut,open,img,text,bg){
+  const h=k=>`<div class="g ${k}" id="g${n}${k}"><div class="in"><div class="pp"></div><div class="say" id="s${n}${k}">${text}</div><div class="half" id="h${n}${k}" style="background-image:url(assets/${img})"></div></div></div>`;
+  $('#slots').insertAdjacentHTML('beforeend',`<div class="scene" id="sl${n}">${h('t')}${h('b')}</div><div class="blade" id="bl${n}"></div>`);
+  M.show('#sl'+n,cut,open+(text?12:14)); if(!window.PLATES) M.show('#bl'+n,cut-5,cut+2); else M.show('#bl'+n,9999);
+  M.kf('#bl'+n,'scaleX',[[cut-5,.02],[cut,1,'gentleIn']]);
+  const G=152, far=text?0:620;
+  for(const [k,s] of [['t',-1],['b',1]]){
+    const e=`#h${n}${k}`, end=far||G;
+    if(text){ M.kf(e,'y',[[cut,0],[cut+13,s*G,'snapSettle'],[open,s*(G+16)]]);
+              M.kf(e,'x',[[cut,0],[cut+13,-s*G*TAN,'snapSettle'],[open,-s*(G+16)*TAN]]);
+              M.kf(e,'scale',[[cut,1],[cut+13,1.045,'snapSettle'],[open,1.05]]);
+              M.kf(`#g${n}${k}`,'y',[[open,0],[open+11,s*640,'accelExit']]);
+              M.kf(`#g${n}${k}`,'boxShadow',[[0,'0 0 0px rgba(20,10,0,0)'],[open,'0 0 0px rgba(20,10,0,0)'],[open,'0 0 70px rgba(20,10,0,.6)']]);
+              M.kf(`#g${n}${k}`,'x',[[open,0],[open+11,-s*640*TAN,'accelExit']]);
+              M.words(`#s${n}${k}`,{at:cut+5,mech:'rise',dist:96,gaps:[4,4,5,5],frames:12,ease:'softLand'});
+    } else  { M.kf(e,'y',[[cut,0],[cut+14,s*far,'whip']]); M.kf(e,'x',[[cut,0],[cut+14,-s*far*TAN,'whip']]); }
+  }
+  M.mark(cut,'cut','slice '+n); if(text) M.mark(open,'cut','open '+n);
+}
+const wipe=(el,a,b)=>{ M.show(el,a); M.kf(el,'clipPath',[[a,'inset(-20% 100% -20% 0%)'],[b,'inset(-20% -4% -20% 0%)']]); };
+
+/* A 0-72 jar */
+M.show('#A',0,72); wipe('#tape',-1+1,34);
+M.camera('#camA',[[0,{scale:1.95,x:0}],[34,{scale:1.8,x:0}],[70,{scale:1.03,x:0},'glide'],[72,{scale:1.02,x:0}]],{origin:'936px 640px'});
+slot(1,72,138,'cut1.jpg',"On paper, it doesn't exist.");
+
+/* B 138-288 form */
+M.show('#B',138,288);
+wipe('#nm',146,186); 
+M.camera('#camB',[[0,{scale:1.86}],[138,{scale:1.86}],[190,{scale:1.76}],[212,{scale:1,y:0},'glide'],[288,{scale:1.025}]],{origin:'880px 280px'});
+wipe('#h1',212,220); wipe('#h2',224,231); wipe('#h3',236,243);
+M.show('#stamp',256); M.kf('#stamp','rotation',[[0,-7]]);
+M.kf('#stamp','scale',[[256,1.7],[259,.97,'accelExit'],[262,1,'softLand']]);
+M.kf('#sheet','y',[[258,0],[260,7],[266,0,'softLand']]); M.mark(259,'press','stamp');
+slot(2,288,336,'cut2.jpg','Registered. Now design it.');
+
+/* C 336-450 label prints */
+M.show('#C',336,450);
+M.camera('#camC',[[0,{scale:1.12}],[336,{scale:1.12}],[398,{scale:1.42},'softInOut'],[450,{scale:1.47}]],{origin:'939px 610px'});
+[['k1',354,-70,30],['k2',366,0,150],['k3',378,64,-22],['k4',390,-40,-60],['k5',402,0,60]].forEach(([k,f,x,y])=>{
+  const e='#lab .'+k; M.show(e,f); M.kf(e,'x',[[f,x],[f+3,x*.12,'softLand'],[f+7,0,'softLand']]); M.kf(e,'y',[[f,y],[f+3,y*.12,'softLand'],[f+7,0,'softLand']]); M.mark(f,'press','ink '+k); });
+M.kf('#sw','x',[[408,0],[440,1150,'softInOut']]);
+slot(3,450,498,'cut3.jpg','Designed. Now put it online.');
+
+/* D 498-594 phone */
+M.show('#D',498,594);
+M.camera('#camD',[[0,{scale:1.12}],[498,{scale:1.12}],[518,{scale:1.18}],[544,{scale:2.55},'glide'],[594,{scale:2.66}]],{origin:'984px 652px'});
+M.kf('#page','y',[[500,250],[522,-20,'softLand']]);
+M.kf('#pic','scale',[[498,1.12],[560,1]]);
+M.show('#tap',556,574); M.kf('#tap','scale',[[556,1.5],[563,1,'softLand'],[566,.74],[571,1.1,'softLand']]);
+M.kf('#btn','scale',[[565,1],[567,.955],[574,1,'softLand']]);
+M.kf('#btn','backgroundColor',[[0,'#14342a'],[568,'#14342a'],[568,'#f0a81c']]);
+M.show('#b1',0,568); M.show('#b2',568); M.mark(566,'press','order');
+
+/* E 594-684 shelf + stock */
+M.show('#E',594,684); M.mark(594,'cut','order to shelf');
+M.camera('#camE',[[0,{scale:1.1}],[594,{scale:1.1}],[684,{scale:1.03}]],{origin:'960px 700px'});
+M.kf('#sys','y',[[594,-250],[606,0,'softLand']]);
+M.kf('#r2','y',[[594,-130],[604,-130],[614,0,'softLand']]); 
+M.kf('#j5','y',[[618,0],[626,-34,'softInOut'],[650,-40]]); M.kf('#j5','x',[[622,0],[644,640,'gentleIn']]); M.kf('#j5','rotation',[[618,0],[626,-3,'softInOut'],[644,5]]);
+M.show('#n5',0,630); M.show('#n4',630); M.kf('#n4','scale',[[630,1.5],[640,1,'softLand']]); M.mark(630,'show','five to four');
+
+/* F 684-828 copper halves */
+M.show('#F',684); slot(4,684,690,'cut4.jpg','');
+$('#sl4').querySelectorAll('.pp,.say').forEach(e=>e.remove()); $('#sl4').querySelectorAll('.g').forEach(e=>e.style.boxShadow='none');
+$('#flat').innerHTML=`<path d="${LOGO.top}" fill="url(#cu)" fill-rule="evenodd"/><path d="${LOGO.bot}" fill="url(#cu)" fill-rule="evenodd"/>`;
+$('#lname').innerHTML=`<path d="${LOGO.name}" fill="#0d1b17"/>`; $('#lsub').innerHTML=`<path d="${LOGO.sub}" fill="#a85a24"/>`;
+M.kf('#fp','scale',[[684,1.12],[828,1.02]]);
+M.words('#q',{at:706,mech:'rise',dist:90,gaps:[5,5],frames:12,ease:'softLand'}); M.kf('#q','scaleY',[[767,1],[773,.12,'accelExit']]); M.hide('#q',773);
+const U=10.7180/1080, C=774/30;                       // world units per px at the mark plane; clamp time
+const px=(x,y)=>[(x-960)*U,(540-y)*U,0];
+M.hero3d('#gl',{envMap:'studio',toneMapping:'agx',ground:false,bloom:0,envIntensity:1.05,
+  key:{position:[-7,6,9],intensity:1.5,color:'#ffd9b0'},rim:{position:[7,-2,5],intensity:1.6},camera:{fov:30,position:[0,0,20],target:[0,0,0]},
+  objects:['top','bot'].map(k=>({id:k,kind:'logo',svg:LOGO[k],center:false,perUnit:U,ref:2000*U,depth:.035,bevelThickness:.0035,bevelSize:.0022,material:'satin',color:'#c27a3c',
+    materialParams:{metalness:.92,roughness:.34,clearcoat:.15,clearcoatRoughness:.3,sheen:0,warp:{amount:.12,scale:.5}}})),
+  state:(t,o,{key,pulse})=>{
+    const s=key(t,[[C+2/30,.75],[C+15/30,.5,'glide']]), cy=key(t,[[C+2/30,540],[C+15/30,335,'glide']]);
+    const gap=key(t,[[C-8/30,128],[C,0,'accelExit'],[C+2/30,5,'softLand'],[C+5/30,0,'softLand']]);
+    const xT=key(t,[[690/30,2100],[708/30,14,'snapSettle'],[C-8/30,0],[C,0]]), xB=key(t,[[694/30,-2100],[712/30,-14,'snapSettle'],[C-8/30,0],[C,0]]);
+    const tilt=key(t,[[690/30,.34],[712/30,.07,'softLand'],[C-8/30,.03],[C,0]]);
+    const x0=960-1000*s,y0=cy-318*s, sl=gap*TAN;
+    const T=px(x0+xT+sl,y0-gap),B=px(x0+xB-sl,y0+gap);
+    return {objects:{top:{position:T,scale:s,rotation:[tilt,0,0]},bot:{position:B,scale:s,rotation:[-tilt*.6,0,0]}},
+      keyPosition:key(t,[[690/30,[-12,5,9]],[C,[-3,6,10]],[828/30,[7,6,10]]]), keyIntensity:1.5+1.0*pulse(t,C+.02,.12)};
+  }});
+M.mark(774,'press','clamp');
+/* the solid mark settles into the official flat logo once the light has crossed it */
+M.kf('#flat','opacity',[[0,0],[790,0],[800,1]]); M.kf('#gl','opacity',[[0,1],[792,1],[802,0]]);
+M.enter('#lname',{at:782,frames:12,ease:'softLand',from:{y:150}}); M.enter('#lsub',{at:787,frames:12,ease:'softLand',from:{y:120}});
+M.enter('#url',{at:794,frames:12,ease:'softLand',from:{y:70}});
+
+const seek=window.__seek;
+if(!/selftest/.test(location.search)) window.__seek=t=>{ window.__mdSnap = t>=22.8; return seek(t); };   // skip WebGL work before the copper arrives
+window.__ready=Motion.loaded().then(()=>{ if(/selftest/.test(location.search)) Motion.selfTest(M,{samples:12}); });
+</script></body></html>

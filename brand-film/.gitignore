@@ -1,0 +1,5 @@
+audio/*.wav
+.plates.html
+draft.mp4*
+*.events.json
+glamified-blank-line.mp4
